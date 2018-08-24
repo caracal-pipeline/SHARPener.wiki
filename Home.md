@@ -1,7 +1,7 @@
-## Parameter file
-Detailed description of the parameter file can be found here.
+## [Parameter file](https://github.com/Fil8/SHARPener/wiki/Parameter-file)
+A detailed description of the parameter file used by `sharpener` and its keywords can be found [here](https://github.com/Fil8/SHARPener/wiki/Parameter-file).
 
-## Tutorials
+## [Tutorials](https://github.com/Fil8/SHARPener/tree/master/tutorials)
 
 [T1: step-by-step spectra extraction](https://github.com/Fil8/SHARPener/blob/master/tutorials/T1_spectra_exctraction.ipynb)
 
