@@ -6,6 +6,9 @@
 
 T3: source finding using catalog
 
-T4: mosaic of continuum image 
+T4: stacking of spectra
+
+T5: operations on single spectra
+
 
 ***
