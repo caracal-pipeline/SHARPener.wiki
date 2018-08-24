@@ -1,3 +1,6 @@
+## Parameter file
+Detailed description of the parameter file can be found here.
+
 ## Tutorials
 
 [T1: step-by-step spectra extraction](https://github.com/Fil8/SHARPener/blob/master/tutorials/T1_spectra_exctraction.ipynb)
@@ -14,3 +17,5 @@ T5: operations on single spectra
 
 
 ***
+
+
