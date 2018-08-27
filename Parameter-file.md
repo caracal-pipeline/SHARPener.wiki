@@ -1,4 +1,4 @@
-**Sharpener_default.yml**
+[**Sharpener_default.yml**](https://github.com/Fil8/SHARPener/blob/master/sharpener_default.yml)
 
 ```
 general:
